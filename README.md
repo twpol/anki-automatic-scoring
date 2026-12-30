@@ -2,6 +2,11 @@
 
 An Anki add-on which automatically scores reviews and progresses.
 
+## Policies
+
+- No AI/LLM use of any kind.
+- No bigotry of any kind.
+
 ## Features
 
 - For typed cards:
